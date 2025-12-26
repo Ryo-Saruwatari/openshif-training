@@ -1,0 +1,13 @@
+resources:
+  - ../../base
+
+patches:
+  - path: replicas_patch.yaml
+
+nameSuffix: -dev
+
+# commonLabels を labels に変更
+labels:
+  - includeSelectors: true
+    pairs:
+      variant: development

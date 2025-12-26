@@ -1,0 +1,12 @@
+resources:
+  - ../../base
+
+patches:
+  - path: resource_patch.yaml
+
+nameSuffix: -prod
+
+labels:
+  - includeSelectors: true
+    pairs:
+      variant: production
